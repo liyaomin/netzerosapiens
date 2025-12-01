@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NET ZERO SAPIENS - Sustainable Retail for a Better Future</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Added Google Fonts for new style -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            /* New Color Palette: Minimalist & Luxe */
+            --primary-color: #2c3e50; /* Dark Slate */
+            --secondary-color: #1a252f;
+            --accent-color: #88b04b; /* Muted Greenery */
+            --text-dark: #1a1a1a;
+            --light-bg: #f4f4f4;
+            --border-color: #e0e0e0;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.8;
+            background-color: #fff;
+        }
+
+        h1, h2, h3, h4, h5, h6, .navbar-brand {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* Navbar Redesign: Dark & Sleek */
+        .navbar {
+            background-color: var(--secondary-color);
+            padding: 1.2rem 0;
+        }
+        .navbar-brand {
+            font-weight: 600;
+            color: #fff !important;
+            letter-spacing: 1px;
+            font-size: 1.4rem;
+        }
+        .nav-link {
+            color: rgba(255,255,255,0.8) !important;
+            font-weight: 400;
+            margin-left: 20px;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            transition: color 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--accent-color) !important;
+        }
+
+        /* Hero Section Redesign */
+        .hero {
+            /* Darker overlay for more contrast */
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 85vh;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 4rem;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+        }
+        .btn-primary {
+            background-color: transparent;
+            border: 2px solid #fff;
+            color: #fff;
+            padding: 15px 40px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 0; /* Sharp corners */
+            transition: all 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #fff;
+            color: var(--text-dark);
+            border-color: #fff;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        /* Products Redesign: Minimalist Cards */
+        .product-card {
+            border: 1px solid var(--border-color);
+            border-radius: 0; /* No rounded corners */
+            transition: all 0.3s;
+            margin-bottom: 30px;
+            box-shadow: none;
+            background: #fff;
+        }
+        .product-card:hover {
+            border-color: var(--accent-color);
+            transform: translateY(-5px);
+        }
+        .product-img {
+            height: 300px; /* Taller images */
+            object-fit: cover;
+            border-radius: 0;
+        }
+        .card-body {
+            padding: 1.5rem;
+            text-align: center;
+        }
+        .card-title {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+        .card-text {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* Stats Section Redesign */
+        .bg-dark {
+            background-color: var(--light-bg) !important;
+            color: var(--text-dark) !important;
+        }
+        .text-success {
+            color: var(--primary-color) !important;
+        }
+
+        /* Contact Form */
+        .form-control {
+            border-radius: 0;
+            border: 1px solid #ddd;
+            padding: 12px;
+            background-color: #f9f9f9;
+        }
+        .form-control:focus {
+            box-shadow: none;
+            border-color: var(--primary-color);
+            background-color: #fff;
+        }
+
+        /* Footer Redesign */
+        footer {
+            background-color: #111;
+            color: #888;
+            padding: 80px 0 40px;
+            font-size: 0.9rem;
+        }
+        footer h5 {
+            color: #fff;
+            letter-spacing: 1px;
+            font-size: 1rem;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+        }
+        footer a:hover {
+            color: var(--accent-color);
+        }
+        .btn-success {
+            background-color: var(--accent-color);
+            border-color: var(--accent-color);
+            border-radius: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <!-- SVG Logo: Changed to White/Monochrome for dark navbar -->
+                <svg width="36" height="36" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="10" y="10" width="80" height="80" stroke="#fff" stroke-width="3"/>
+                    <path d="M50 25 L 50 75" stroke="#fff" stroke-width="2"/>
+                    <path d="M25 50 L 75 50" stroke="#fff" stroke-width="2"/>
+                    <circle cx="50" cy="50" r="15" fill="#88b04b"/>
+                </svg>
+                <span class="ms-2">NET ZERO SAPIENS</span>
+            </a>
+            <button class="navbar-toggler navbar-dark" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Philosophy</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Collection</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <h1>The Future of Retail is <br> <span style="color: var(--accent-color);">Conscious</span></h1>
+                    <p class="lead mb-5" style="font-weight: 300; letter-spacing: 1px;">PREMIUM SUSTAINABLE GOODS FOR THE MODERN SAPIENS</p>
+                    <a href="#products" class="btn btn-primary btn-lg">View Collection</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-5 order-md-2">
+                    <!-- Changed image to something more abstract/clean -->
+                    <img src="https://images.unsplash.com/photo-1509395062183-67c5ad6faff9?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Sustainable Concept" class="img-fluid" style="box-shadow: 20px 20px 0px var(--light-bg);">
+                </div>
+                <div class="col-md-7 order-md-1 pe-md-5">
+                    <h6 class="text-uppercase" style="color: var(--accent-color); letter-spacing: 2px;">Our Philosophy</h6>
+                    <h2 class="mb-4 display-5">Redefining Consumption</h2>
+                    <p class="text-muted">NET ZERO SAPIENS LIMITED is not just a retail company; it is a movement towards a balanced existence. Located in the heart of Hong Kong, we curate products that merge aesthetic excellence with environmental integrity.</p>
+                    <p class="text-muted">We believe luxury lies in longevity and responsibility. Our selection process is rigorous, ensuring that every item—from home decor to personal technology—contributes to a net-zero carbon footprint.</p>
+                    
+                    <div class="row mt-5">
+                        <div class="col-4 text-center">
+                            <i class="fas fa-leaf fa-2x mb-3" style="color: var(--primary-color)"></i>
+                            <p class="small text-uppercase fw-bold">Ethical</p>
+                        </div>
+                        <div class="col-4 text-center">
+                            <i class="fas fa-recycle fa-2x mb-3" style="color: var(--primary-color)"></i>
+                            <p class="small text-uppercase fw-bold">Circular</p>
+                        </div>
+                        <div class="col-4 text-center">
+                            <i class="fas fa-globe-asia fa-2x mb-3" style="color: var(--primary-color)"></i>
+                            <p class="small text-uppercase fw-bold">Global</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h6 class="text-uppercase" style="color: var(--accent-color); letter-spacing: 2px;">Shop Categories</h6>
+                <h2 class="display-5">Essential Collections</h2>
+            </div>
+            <div class="row">
+                <!-- Product 1 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="card-img-top product-img" alt="Eco Home">
+                        <div class="card-body">
+                            <h5 class="card-title">Living</h5>
+                            <p class="card-text">Minimalist decor & sustainable kitchenware.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="card-img-top product-img" alt="Sustainable Fashion">
+                        <div class="card-body">
+                            <h5 class="card-title">Apparel</h5>
+                            <p class="card-text">Organic fabrics for the modern wardrobe.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="col-md-4">
+                    <div class="card product-card">
+                        <img src="https://images.unsplash.com/photo-1592136957897-b9b6b4ef381d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" class="card-img-top product-img" alt="Personal Care">
+                        <div class="card-body">
+                            <h5 class="card-title">Wellness</h5>
+                            <p class="card-text">Zero-waste care for body and mind.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section (Inverted colors for this theme) -->
+    <section class="bg-dark py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-3">
+                    <h2 class="display-4 fw-bold">100%</h2>
+                    <p class="text-muted text-uppercase small ls-2">Carbon Offset</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h2 class="display-4 fw-bold">50+</h2>
+                    <p class="text-muted text-uppercase small ls-2">Curated Brands</p>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <h2 class="display-4 fw-bold">HK</h2>
+                    <p class="text-muted text-uppercase small ls-2">Based HQ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-5 mb-4">
+                    <h2 class="mb-4">Connect With Us</h2>
+                    <p class="mb-5 text-muted">For inquiries regarding partnerships, products, or our sustainability reports.</p>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-uppercase fw-bold small">Visit</h6>
+                        <p class="text-muted">Rm A 26/F CASA 880, 880 KING'S RD<br>Hong Kong</p>
+                    </div>
+                    
+                    <div class="mb-4">
+                        <h6 class="text-uppercase fw-bold small">Contact</h6>
+                        <p class="text-muted">
+                            <a href="mailto:dev@netzerosapiens.asia" class="text-decoration-none text-muted">dev@netzerosapiens.asia</a><br>
+                            +852 63521829
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <form class="p-4 bg-light">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" class="form-control" placeholder="Name">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="email" class="form-control" placeholder="Email">
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="5" placeholder="How can we help?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark rounded-0 px-4 py-2">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white">NET ZERO SAPIENS</h5>
+                    <p class="text-muted">Curating a sustainable future through conscious retail.</p>
+                </div>
+                <div class="col-md-2 mb-4">
+                    <h5>Explore</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">Philosophy</a></li>
+                        <li><a href="#products">Collection</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <h5>Stay Updated</h5>
+                    <div class="input-group mb-3">
+                        <input type="text" class="form-control rounded-0 border-0" placeholder="Email Address">
+                        <button class="btn btn-success" type="button">JOIN</button>
+                    </div>
+                </div>
+            </div>
+            <hr style="border-color: #333;">
+            <div class="text-center pt-3">
+                <p class="mb-0 small text-muted">&copy; 2025 NET ZERO SAPIENS LIMITED. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
